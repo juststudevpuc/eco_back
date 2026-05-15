@@ -12,7 +12,7 @@ class DeliveryController extends Controller
     public function search(Request $request)
     {
         $query = $request->query("q");
-        $delivery = Delivery::where("email", "like", "%" . $query . "%")->get();
+        $delivery = Delivery::where("email", "li    ke", "%" . $query . "%")->get();
 
         return response()->json([
             "Query" => $query,

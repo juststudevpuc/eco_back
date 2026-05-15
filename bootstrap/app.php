@@ -14,9 +14,10 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         //
-        $middleware->alias([
-            "checkAdmin" => CheckAdmin::class,
+         $middleware->alias([
+            "checkAdmin" => CheckAdmin::class
         ]);
+       
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

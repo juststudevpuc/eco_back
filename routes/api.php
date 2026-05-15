@@ -36,6 +36,11 @@ Route::prefix("product")->group(function () {
     Route::get("/", [ProductController::class, "index"]);
     Route::get("/{id}", [ProductController::class, "show"]);
 });
+Route::prefix("productDetail")->group(function () {
+    Route::get("/", [ProductDetailController::class, "index"]);
+
+    Route::get("/{id}", [ProductDetailController::class, "show"]);
+});
 // admin
 Route::prefix("admin/product")->middleware(["auth:sanctum", "checkAdmin"])->group(function () {
     Route::post("/", [ProductController::class, "store"]);

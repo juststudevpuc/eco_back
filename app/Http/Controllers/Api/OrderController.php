@@ -128,7 +128,7 @@ class OrderController extends Controller
             "detail.*.total" => "required",
         ]);
 
-        //order : ORD00001
+        //order_no : ORD00001
 
         $lastOrder = Order::orderBy("_id", "desc")->first();
         if ($lastOrder) {
